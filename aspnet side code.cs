@@ -10,8 +10,8 @@ Service.cs
         public string SendNotification(string deviceId, string message)
         {
             var RegId = deviceId;
-            var ApplicationID = "AIzaSyDJA-cWmTa0wzgXkxGAvlQ0cd6nPkI31No";
-            var SENDER_ID = "268098525942";
+            var ApplicationID = "YOUR_GCM_API_KEY";
+            var SENDER_ID = "YOUR_GCM_SENDER_ID";
             var value = message; //message text box
 
             WebRequest tRequest;

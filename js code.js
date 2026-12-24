@@ -1,7 +1,7 @@
  function RegisterGCM() {
         //register device to GCM & send key to server 
         var push = PushNotification.init({
-            "android": { "senderID": "268098525942" },
+            "android": { "senderID": "YOUR_GCM_SENDER_ID" },
             "ios": { "alert": "true", "badge": "true", "sound": "true" },
             "windows": {}
         });
